@@ -1,4 +1,3 @@
-# file: .github/workflows/show-directory.yml
 name: show-directory
 # on – определяет события, которые запускают воркфлоу
 on: push
