@@ -3,26 +3,17 @@ name: ci-app
 on: push
 
 jobs:
-  setup:
+  build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
         uses: actions/checkout@v2
-      - name: Make setup
+
+      - name: Set up project
         run: make setup
 
-  test:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout code
-        uses: actions/checkout@v2
-      - name: Make test
+      - name: Run tests
         run: make test
 
-  lint:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout code
-        uses: actions/checkout@v2
-      - name: Make lint
+      - name: Run linter
         run: make lint
