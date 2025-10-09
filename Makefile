@@ -1,7 +1,7 @@
 say-hello:
 	@echo "Hello, World!"
-ci-app:
-	setup: install build
+
+setup: install build
 
 install:
 	npm install
@@ -18,4 +18,3 @@ test:
 lint:
 	npx eslint .
 
-.PHONY: build
