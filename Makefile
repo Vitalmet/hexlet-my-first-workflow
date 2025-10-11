@@ -1,7 +1,7 @@
+.PHONY: setup start test lint say-hello
+
 say-hello:
 	@echo "Hello, World!"
-
-.PHONY: setup start test lint
 
 setup:
 	@echo "Настраиваю проект..."
